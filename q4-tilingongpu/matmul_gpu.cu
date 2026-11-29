@@ -81,7 +81,7 @@ int main(void) {
     cudaMemcpy(dB, hB, bytes, cudaMemcpyHostToDevice);
 
     const int sizes[] = {4, 8, 16, 32};
-    printf("%-6s %5s %10s %9s  %s\n", "kernel", "block", "avg (ms)", "GFLOPS", "check");
+    printf("%-6s %5s %10s  %s\n", "kernel", "block", "avg (ms)", "check");
 
     for (int tiled = 0; tiled < 2; tiled++) {
         for (int s = 0; s < 4; s++) {
@@ -104,7 +104,6 @@ int main(void) {
                 total += now() - t0;
             }
             double avg_ms = total / RUNS * 1e3;
-            double gflops = 2.0 * N * N * N / (avg_ms / 1e3) / 1e9;
 
             cudaMemcpy(hC, dC, bytes, cudaMemcpyDeviceToHost);
             int ok = 1;
@@ -112,8 +111,8 @@ int main(void) {
                 if (!(fabsf(hC[i] - hRef[i]) <= 1e-3f * fmaxf(1.0f, fabsf(hRef[i]))))
                     ok = 0;
 
-            printf("%-6s %5d %10.3f %9.1f  %s\n", tiled ? "tiled" : "naive", bs,
-                   avg_ms, gflops, ok ? "PASS" : "FAIL");
+            printf("%-6s %5d %10.3f  %s\n", tiled ? "tiled" : "naive", bs,
+                   avg_ms, ok ? "PASS" : "FAIL");
         }
     }
     return 0;
