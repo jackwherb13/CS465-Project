@@ -1,0 +1,140 @@
+
+Run 1 | Threads 64
+Threads: 64 | Time: 1.497321 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 32
+Threads: 32 | Time: 1.275300 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 16
+Threads: 16 | Time: 1.126825 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 8
+Threads: 8 | Time: 1.025172 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 4
+Threads: 4 | Time: 2.034962 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 2
+Threads: 2 | Time: 4.042413 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 1
+Threads: 1 | Time: 8.043993 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 64
+Threads: 64 | Time: 1.455776 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 32
+Threads: 32 | Time: 1.357685 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 16
+Threads: 16 | Time: 1.085958 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 8
+Threads: 8 | Time: 1.027123 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 4
+Threads: 4 | Time: 2.031127 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 2
+Threads: 2 | Time: 4.004920 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 1
+Threads: 1 | Time: 8.022661 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 64
+Threads: 64 | Time: 1.416346 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 32
+Threads: 32 | Time: 1.264957 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 16
+Threads: 16 | Time: 1.080750 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 8
+Threads: 8 | Time: 1.019252 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 4
+Threads: 4 | Time: 2.020026 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 2
+Threads: 2 | Time: 4.011237 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 1
+Threads: 1 | Time: 8.021083 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 64
+Threads: 64 | Time: 1.507314 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 32
+Threads: 32 | Time: 1.395102 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 16
+Threads: 16 | Time: 1.103496 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 8
+Threads: 8 | Time: 1.027945 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 4
+Threads: 4 | Time: 2.033030 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 2
+Threads: 2 | Time: 4.044059 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 1
+Threads: 1 | Time: 8.088770 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS

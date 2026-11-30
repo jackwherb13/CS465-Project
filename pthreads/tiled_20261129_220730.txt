@@ -1,0 +1,580 @@
+
+Run 1 | Threads 1 | Tile 8
+Threads: 1 | Tile: 8 | Time: 5.779297 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 1 | Tile 16
+Threads: 1 | Tile: 16 | Time: 5.665519 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 1 | Tile 32
+Threads: 1 | Tile: 32 | Time: 5.638220 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 1 | Tile 64
+Threads: 1 | Tile: 64 | Time: 6.009442 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 1 | Tile 128
+Threads: 1 | Tile: 128 | Time: 6.611389 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 2 | Tile 8
+Threads: 2 | Tile: 8 | Time: 2.881522 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 2 | Tile 16
+Threads: 2 | Tile: 16 | Time: 2.841453 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 2 | Tile 32
+Threads: 2 | Tile: 32 | Time: 2.828737 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 2 | Tile 64
+Threads: 2 | Tile: 64 | Time: 3.012456 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 2 | Tile 128
+Threads: 2 | Tile: 128 | Time: 3.290797 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 4 | Tile 8
+Threads: 4 | Tile: 8 | Time: 1.444690 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 4 | Tile 16
+Threads: 4 | Tile: 16 | Time: 1.420189 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 4 | Tile 32
+Threads: 4 | Tile: 32 | Time: 1.417498 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 4 | Tile 64
+Threads: 4 | Tile: 64 | Time: 1.516135 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 4 | Tile 128
+Threads: 4 | Tile: 128 | Time: 1.664731 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 8 | Tile 8
+Threads: 8 | Tile: 8 | Time: 0.728940 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 8 | Tile 16
+Threads: 8 | Tile: 16 | Time: 0.710955 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 8 | Tile 32
+Threads: 8 | Tile: 32 | Time: 0.748905 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 8 | Tile 64
+Threads: 8 | Tile: 64 | Time: 0.754265 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 8 | Tile 128
+Threads: 8 | Tile: 128 | Time: 0.824412 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 16 | Tile 8
+Threads: 16 | Tile: 8 | Time: 0.767931 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 16 | Tile 16
+Threads: 16 | Tile: 16 | Time: 0.802471 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 16 | Tile 32
+Threads: 16 | Tile: 32 | Time: 0.814774 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 16 | Tile 64
+Threads: 16 | Tile: 64 | Time: 0.848604 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 32 | Tile 8
+Threads: 32 | Tile: 8 | Time: 0.926090 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 32 | Tile 16
+Threads: 32 | Tile: 16 | Time: 0.906645 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 32 | Tile 32
+Threads: 32 | Tile: 32 | Time: 0.849684 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 64 | Tile 8
+Threads: 64 | Tile: 8 | Time: 1.023252 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 1 | Threads 64 | Tile 16
+Threads: 64 | Tile: 16 | Time: 1.015369 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 1 | Tile 8
+Threads: 1 | Tile: 8 | Time: 5.788563 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 1 | Tile 16
+Threads: 1 | Tile: 16 | Time: 5.667663 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 1 | Tile 32
+Threads: 1 | Tile: 32 | Time: 5.641047 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 1 | Tile 64
+Threads: 1 | Tile: 64 | Time: 6.006396 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 1 | Tile 128
+Threads: 1 | Tile: 128 | Time: 6.581836 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 2 | Tile 8
+Threads: 2 | Tile: 8 | Time: 2.883042 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 2 | Tile 16
+Threads: 2 | Tile: 16 | Time: 2.837131 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 2 | Tile 32
+Threads: 2 | Tile: 32 | Time: 2.814481 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 2 | Tile 64
+Threads: 2 | Tile: 64 | Time: 3.008470 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 2 | Tile 128
+Threads: 2 | Tile: 128 | Time: 3.300340 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 4 | Tile 8
+Threads: 4 | Tile: 8 | Time: 1.444211 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 4 | Tile 16
+Threads: 4 | Tile: 16 | Time: 1.421298 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 4 | Tile 32
+Threads: 4 | Tile: 32 | Time: 1.413763 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 4 | Tile 64
+Threads: 4 | Tile: 64 | Time: 1.518678 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 4 | Tile 128
+Threads: 4 | Tile: 128 | Time: 1.649411 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 8 | Tile 8
+Threads: 8 | Tile: 8 | Time: 0.723967 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 8 | Tile 16
+Threads: 8 | Tile: 16 | Time: 0.711039 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 8 | Tile 32
+Threads: 8 | Tile: 32 | Time: 0.709649 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 8 | Tile 64
+Threads: 8 | Tile: 64 | Time: 0.759578 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 8 | Tile 128
+Threads: 8 | Tile: 128 | Time: 0.827230 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 16 | Tile 8
+Threads: 16 | Tile: 8 | Time: 0.771040 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 16 | Tile 16
+Threads: 16 | Tile: 16 | Time: 0.800008 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 16 | Tile 32
+Threads: 16 | Tile: 32 | Time: 0.775259 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 16 | Tile 64
+Threads: 16 | Tile: 64 | Time: 0.813675 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 32 | Tile 8
+Threads: 32 | Tile: 8 | Time: 0.854909 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 32 | Tile 16
+Threads: 32 | Tile: 16 | Time: 0.855647 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 32 | Tile 32
+Threads: 32 | Tile: 32 | Time: 0.894845 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 64 | Tile 8
+Threads: 64 | Tile: 8 | Time: 1.000513 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 2 | Threads 64 | Tile 16
+Threads: 64 | Tile: 16 | Time: 0.961274 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 1 | Tile 8
+Threads: 1 | Tile: 8 | Time: 5.778140 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 1 | Tile 16
+Threads: 1 | Tile: 16 | Time: 5.666655 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 1 | Tile 32
+Threads: 1 | Tile: 32 | Time: 5.663487 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 1 | Tile 64
+Threads: 1 | Tile: 64 | Time: 6.012619 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 1 | Tile 128
+Threads: 1 | Tile: 128 | Time: 6.589927 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 2 | Tile 8
+Threads: 2 | Tile: 8 | Time: 2.879774 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 2 | Tile 16
+Threads: 2 | Tile: 16 | Time: 2.836275 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 2 | Tile 32
+Threads: 2 | Tile: 32 | Time: 2.828550 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 2 | Tile 64
+Threads: 2 | Tile: 64 | Time: 3.015912 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 2 | Tile 128
+Threads: 2 | Tile: 128 | Time: 3.295947 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 4 | Tile 8
+Threads: 4 | Tile: 8 | Time: 1.461551 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 4 | Tile 16
+Threads: 4 | Tile: 16 | Time: 1.431800 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 4 | Tile 32
+Threads: 4 | Tile: 32 | Time: 1.420442 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 4 | Tile 64
+Threads: 4 | Tile: 64 | Time: 1.537795 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 4 | Tile 128
+Threads: 4 | Tile: 128 | Time: 1.659811 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 8 | Tile 8
+Threads: 8 | Tile: 8 | Time: 0.723405 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 8 | Tile 16
+Threads: 8 | Tile: 16 | Time: 0.710277 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 8 | Tile 32
+Threads: 8 | Tile: 32 | Time: 0.704721 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 8 | Tile 64
+Threads: 8 | Tile: 64 | Time: 0.754678 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 8 | Tile 128
+Threads: 8 | Tile: 128 | Time: 0.823979 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 16 | Tile 8
+Threads: 16 | Tile: 8 | Time: 0.772824 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 16 | Tile 16
+Threads: 16 | Tile: 16 | Time: 0.761118 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 16 | Tile 32
+Threads: 16 | Tile: 32 | Time: 0.797633 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 16 | Tile 64
+Threads: 16 | Tile: 64 | Time: 0.848816 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 32 | Tile 8
+Threads: 32 | Tile: 8 | Time: 0.923640 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 32 | Tile 16
+Threads: 32 | Tile: 16 | Time: 0.893804 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 32 | Tile 32
+Threads: 32 | Tile: 32 | Time: 0.899515 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 64 | Tile 8
+Threads: 64 | Tile: 8 | Time: 0.986149 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 3 | Threads 64 | Tile 16
+Threads: 64 | Tile: 16 | Time: 1.011966 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 1 | Tile 8
+Threads: 1 | Tile: 8 | Time: 5.780968 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 1 | Tile 16
+Threads: 1 | Tile: 16 | Time: 5.670963 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 1 | Tile 32
+Threads: 1 | Tile: 32 | Time: 5.637526 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 1 | Tile 64
+Threads: 1 | Tile: 64 | Time: 6.022516 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 1 | Tile 128
+Threads: 1 | Tile: 128 | Time: 6.603422 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 2 | Tile 8
+Threads: 2 | Tile: 8 | Time: 2.894124 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 2 | Tile 16
+Threads: 2 | Tile: 16 | Time: 2.845356 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 2 | Tile 32
+Threads: 2 | Tile: 32 | Time: 2.815254 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 2 | Tile 64
+Threads: 2 | Tile: 64 | Time: 3.016417 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 2 | Tile 128
+Threads: 2 | Tile: 128 | Time: 3.295850 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 4 | Tile 8
+Threads: 4 | Tile: 8 | Time: 1.442265 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 4 | Tile 16
+Threads: 4 | Tile: 16 | Time: 1.420009 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 4 | Tile 32
+Threads: 4 | Tile: 32 | Time: 1.409412 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 4 | Tile 64
+Threads: 4 | Tile: 64 | Time: 1.513584 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 4 | Tile 128
+Threads: 4 | Tile: 128 | Time: 1.646246 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 8 | Tile 8
+Threads: 8 | Tile: 8 | Time: 0.724669 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 8 | Tile 16
+Threads: 8 | Tile: 16 | Time: 0.711379 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 8 | Tile 32
+Threads: 8 | Tile: 32 | Time: 0.704749 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 8 | Tile 64
+Threads: 8 | Tile: 64 | Time: 0.759011 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 8 | Tile 128
+Threads: 8 | Tile: 128 | Time: 0.829433 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 16 | Tile 8
+Threads: 16 | Tile: 8 | Time: 0.809242 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 16 | Tile 16
+Threads: 16 | Tile: 16 | Time: 0.781595 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 16 | Tile 32
+Threads: 16 | Tile: 32 | Time: 0.756145 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 16 | Tile 64
+Threads: 16 | Tile: 64 | Time: 0.799778 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 32 | Tile 8
+Threads: 32 | Tile: 8 | Time: 0.950799 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 32 | Tile 16
+Threads: 32 | Tile: 16 | Time: 0.882278 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 32 | Tile 32
+Threads: 32 | Tile: 32 | Time: 0.987283 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 64 | Tile 8
+Threads: 64 | Tile: 8 | Time: 1.031122 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
+
+Run 4 | Threads 64 | Tile 16
+Threads: 64 | Tile: 16 | Time: 1.018309 seconds
+matrix_C[0][0]: 2321259
+Verification: PASS
